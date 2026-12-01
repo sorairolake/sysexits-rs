@@ -29,7 +29,7 @@ name = "isutf8"
 required-features = ["std"]
 
 [dev-dependencies]
-clap = { version = "4.6.1", features = ["derive"] }
+clap = { version = "4.6.9", features = ["derive"] }
 proptest = "1.11.0"
 test-strategy = "0.4.5"
 
