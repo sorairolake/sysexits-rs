@@ -23,10 +23,10 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Validate the CITATION.cff file
-        uses: docker://citationcff/cffconvert:2.0.0
+        uses: docker://citationcff/cffconvert:2.0.0@sha256:f8c5dc5fa8013e5c3635b1c2695bf54eac4d319719f8acdbb7b7ad7a778e46ea
         with:
           args: --validate
