@@ -48,7 +48,7 @@ Please see the [examples] directory for examples of using this library.
 
 ## Minimum supported Rust version
 
-The minimum supported Rust version (MSRV) of this library is v1.87.0.
+The minimum supported Rust version (MSRV) of this library is v1.88.0.
 
 ## Source code
 
