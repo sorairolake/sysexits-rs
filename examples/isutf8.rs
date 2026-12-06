@@ -31,14 +31,14 @@ fn main() -> ExitCode {
             Ok(data) => data,
             Err(err) => {
                 eprintln!("Error: {err}");
-                return ExitCode::from(err);
+                return err.into();
             }
         }
     } else {
         let mut buf = Vec::new();
         if let Err(err) = io::stdin().read_to_end(&mut buf) {
             eprintln!("Error: {err}");
-            return ExitCode::from(err);
+            return err.into();
         }
         buf
     };
