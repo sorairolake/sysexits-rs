@@ -307,6 +307,18 @@ mod tests {
     }
 
     #[test]
+    fn size_of_exit_code() {
+        assert_eq!(size_of::<ExitCode>(), size_of::<u8>());
+        assert_eq!(size_of::<Option<ExitCode>>(), size_of::<u8>());
+    }
+
+    #[test]
+    fn align_of_exit_code() {
+        assert_eq!(align_of::<ExitCode>(), align_of::<u8>());
+        assert_eq!(align_of::<Option<ExitCode>>(), align_of::<u8>());
+    }
+
+    #[test]
     fn clone() {
         assert_eq!(ExitCode::Ok.clone(), ExitCode::Ok);
     }
