@@ -47,7 +47,7 @@ doc $RUSTDOCFLAGS="--cfg docsrs":
 
 # Run the linter for GitHub Actions workflow files
 lint-github-actions:
-    jactionlint --verbose --profile correctness
+    arbitre --verbose --profile correctness
 
 # Run the formatter for the README
 fmt-readme:
